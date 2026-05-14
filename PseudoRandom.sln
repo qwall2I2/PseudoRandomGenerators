@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34018.315
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PseudoRandom", "PseudoRandom\PseudoRandom.vcxproj", "{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "PRNG", "PRNG", "{33A36AA4-0B67-40B5-9B0F-96A3A9016818}"
+	ProjectSection(SolutionItems) = preProject
+		PseudoRandom\ICG.cpp = PseudoRandom\ICG.cpp
+		PseudoRandom\ICG.h = PseudoRandom\ICG.h
+		PseudoRandom\LCG.cpp = PseudoRandom\LCG.cpp
+		PseudoRandom\LCG.h = PseudoRandom\LCG.h
+		PseudoRandom\LFSR.cpp = PseudoRandom\LFSR.cpp
+		PseudoRandom\LFSR.h = PseudoRandom\LFSR.h
+		PseudoRandom\MersenneTwister.cpp = PseudoRandom\MersenneTwister.cpp
+		PseudoRandom\MersenneTwister.h = PseudoRandom\MersenneTwister.h
+		PseudoRandom\MidSqGen.cpp = PseudoRandom\MidSqGen.cpp
+		PseudoRandom\MidSqGen.h = PseudoRandom\MidSqGen.h
+		PseudoRandom\PLCG.cpp = PseudoRandom\PLCG.cpp
+		PseudoRandom\PLCG.h = PseudoRandom\PLCG.h
+		PseudoRandom\StatisticalTests.cpp = PseudoRandom\StatisticalTests.cpp
+		PseudoRandom\StatisticalTests.h = PseudoRandom\StatisticalTests.h
+		PseudoRandom\testPRNG.cpp = PseudoRandom\testPRNG.cpp
+		PseudoRandom\testPRNG.h = PseudoRandom\testPRNG.h
+		PseudoRandom\Xorshift.cpp = PseudoRandom\Xorshift.cpp
+		PseudoRandom\Xorshift.h = PseudoRandom\Xorshift.h
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Debug|x64.ActiveCfg = Debug|x64
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Debug|x64.Build.0 = Debug|x64
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Debug|x86.ActiveCfg = Debug|Win32
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Debug|x86.Build.0 = Debug|Win32
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Release|x64.ActiveCfg = Release|x64
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Release|x64.Build.0 = Release|x64
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Release|x86.ActiveCfg = Release|Win32
+		{AC60AFCA-ECE4-4D73-BDEC-7DCC40621ACC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5071E7F3-0FF9-437D-98CF-E714AF8E50F9}
+	EndGlobalSection
+EndGlobal
